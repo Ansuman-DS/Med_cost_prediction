@@ -73,7 +73,7 @@ Among tested models, Random Forest Regressor achieved the best predictive perfor
 
 Clone the repository and install the required dependencies:
 
-git clone https://github.com//medical-cost-prediction.git
+git clone [https://github.com//medical-cost-prediction.git](https://github.com/Ansuman-DS/Med_cost_prediction)
 cd medical-cost-prediction
 pip install -r requirements.txt
 
